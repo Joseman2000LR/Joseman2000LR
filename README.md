@@ -8,7 +8,7 @@
 
 # Hola, soy Jose Manuel 👋
 
-Técnico en Instalaciones de Telecomunicaciones, radioaficionado  y la tecnología.
+Técnico en Instalaciones de Telecomunicaciones.
 
 Este es mi espacio en GitHub para compartir scripts, pequeños programas y configuraciones  mis hobbyes (radio y Meshtastic).
 
